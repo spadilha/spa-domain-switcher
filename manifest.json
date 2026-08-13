@@ -7,10 +7,6 @@
     "activeTab",
     "tabs"
   ],
-  "web_accessible_resources": [{
-    "resources": ["projects.json"],
-    "matches": ["<all_urls>"]
-  }],
   "background": {
     "service_worker": "background.js"
   },
