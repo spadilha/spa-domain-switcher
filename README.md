@@ -65,6 +65,8 @@ You can configure multiple projects by adding more objects to the `projects` arr
 
 ## Usage
 
+Once installed, Domain Switcher is available from Chrome's extensions menu. Pin it to the toolbar for quick access. Click the icon to open a popup with the available environment buttons.
+
 1. Open a page whose hostname is configured in `projects.json`.
 2. Click the Domain Switcher icon.
 3. Select **Local**, **Dev**, **Staging**, or **Production**.
