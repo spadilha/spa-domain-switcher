@@ -4,6 +4,8 @@ Domain Switcher is a Chrome extension for quickly switching the current page bet
 
 It keeps the current path and query string when changing environments. For example, switching from a staging product page to production opens the equivalent product page on the production domain.
 
+![Domain Switcher popup showing the available environments](screenshot.png)
+
 ## Installation
 
 1. Download or clone this repository.
