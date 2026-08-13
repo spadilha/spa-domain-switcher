@@ -16,7 +16,7 @@ It keeps the current path and query string when changing environments. For examp
    ```
 
 3. Edit `projects.json` with your projects and domains. See [Configuration](#configuration) for the expected format.
-4. Open `chrome://extensions` in Chrome.
+4. Open `chrome://extensions` in Chrome. On macOS, you can also select **Window → Extensions** from the menu bar.
 5. Enable **Developer mode**.
 6. Click **Load unpacked** and select this repository's folder.
 7. Optionally, pin Domain Switcher to the Chrome toolbar for easier access.
