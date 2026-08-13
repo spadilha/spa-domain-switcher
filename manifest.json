@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Domain Switcher",
+  "version": "1.0",
+  "description": "Switch between different project environments.",
+  "permissions": [
+    "activeTab",
+    "tabs"
+  ],
+  "web_accessible_resources": [{
+    "resources": ["projects.json"],
+    "matches": ["<all_urls>"]
+  }],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "128": "icons/domain-switcher.png"
+    }
+  },
+  "icons": {
+    "128": "icons/domain-switcher.png"
+  }
+}

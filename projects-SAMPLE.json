@@ -1,0 +1,24 @@
+{
+	"projects": [
+		{
+			"name": "Site Name",
+			"color": "#00583D",
+			"domains": {
+				"local": "https://mysite.lndo.site",
+				"dev": "https://mysite-edev.wpengine.com",
+				"staging": "https://mysite-stg.wpengine.com",
+				"prod": "https://www.mysite.com"
+			}
+		},
+		{
+			"name": "Another Name",
+			"color": "#ff00dd",
+			"domains": {
+				"local": "https://mysite2.lndo.site",
+				"dev": "https://mysite2-edev.wpengine.com",
+				"staging": "https://mysite2-stg.wpengine.com",
+				"prod": "https://www.mysite2.com"
+			}
+		}
+	]
+}
